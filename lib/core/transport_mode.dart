@@ -20,6 +20,8 @@ TransportMode transportModeFromProductClass(int? productClass) {
   switch (productClass) {
     case 1:
       return TransportMode.train;
+    case 2:
+      return TransportMode.metro;
     case 4:
       return TransportMode.lightRail;
     case 5:
